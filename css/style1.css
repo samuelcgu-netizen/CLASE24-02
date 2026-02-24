@@ -1,0 +1,29 @@
+*{
+    padding: 0px;
+    margin: 5px;
+    border:0px;
+}
+body{
+ background-color: yellow;
+}
+header{
+    background-color: orange;
+    width: auto;
+    height: 60px;
+}
+nav{
+    background-color: rgb(235, 165, 235);
+}
+section{
+    background-color: azure;
+    width: auto;
+    height: 200px;
+}
+aside{
+    background-color: rgb(146, 113, 177);
+}
+footer{
+    background-color: rgb(164, 194, 113);
+    width: auto;
+    height: 50px;
+}
